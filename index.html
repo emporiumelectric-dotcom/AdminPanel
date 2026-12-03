@@ -124,6 +124,62 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
 .bulk-item-num{background:var(--black);color:#fff;font-size:0.65rem;font-weight:900;padding:3px 8px;flex-shrink:0}
 .bulk-item-url{font-size:0.68rem;color:var(--gray);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .field-label-inline{display:block;font-size:0.65rem;font-weight:800;letter-spacing:0.15em;text-transform:uppercase;color:var(--gray);margin-bottom:0.5rem}
+/* SAVE ROW */
+.save-row{display:flex;gap:10px;flex-wrap:wrap}.save-row .btn-save{flex:1;min-width:200px}
+.btn-save.alt{background:#fff;color:var(--black);border:1.5px solid var(--black)}.btn-save.alt:hover{background:var(--black);color:#fff}
+.photo-upload-btn.drag{border-color:var(--red);color:var(--red);background:#fff}
+/* LIST FILTERS */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
+.chip{background:#fff;border:1.5px solid var(--border);font-family:Montserrat,sans-serif;font-size:0.62rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;padding:6px 12px;cursor:pointer;color:var(--gray)}
+.chip.on{background:var(--black);border-color:var(--black);color:#fff}
+.chip .n{opacity:.7;margin-left:4px}
+.pub-badge{display:inline-block;font-size:0.58rem;font-weight:800;padding:2px 8px;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;margin-top:4px}
+.pub-live{background:#e3f2fd;color:#1565c0}.pub-draft{background:#f3e5f5;color:#6a1b9a}
+.btn-photo{background:none;border:1px solid var(--border);color:var(--black);font-family:Montserrat,sans-serif;font-size:0.6rem;font-weight:700;padding:4px 10px;cursor:pointer;text-transform:uppercase;letter-spacing:0.08em;margin-right:6px}
+.btn-photo:hover{border-color:var(--red);color:var(--red)}
+.btn-pub{background:#1565c0;color:#fff;border:none;font-family:Montserrat,sans-serif;font-size:0.65rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;padding:8px 14px;cursor:pointer}
+.btn-hide{background:#6a1b9a;color:#fff;border:none;font-family:Montserrat,sans-serif;font-size:0.65rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;padding:8px 14px;cursor:pointer}
+.notice{font-size:0.72rem;padding:0.8rem 1rem;margin-bottom:1rem;border:1.5px solid}
+.notice.warn{background:#fff8e1;border-color:#f2d67e;color:#7a4b00}
+.notice.ok{background:#e8f5e9;border-color:#a5d6a7;color:#2e7d32}
+/* BULK ADD */
+.bulk-input-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:0.8rem}
+.btn-file{border:1.5px dashed var(--border);background:var(--off);font-family:Montserrat,sans-serif;font-size:0.68rem;font-weight:700;padding:0.8rem 1.2rem;cursor:pointer;color:var(--gray)}
+.btn-file:hover{border-color:var(--red);color:var(--red)}
+.bulk-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:1rem 0}
+.bulk-tools input,.bulk-tools select{padding:0.55rem 0.7rem;border:1.5px solid var(--border);font-family:Montserrat,sans-serif;font-size:0.72rem;background:#fff;outline:none}
+.bulk-tools input[type=text]{flex:1;min-width:180px}
+.btn-small{background:#fff;border:1.5px solid var(--black);color:var(--black);font-family:Montserrat,sans-serif;font-size:0.62rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.btn-small:hover{background:var(--black);color:#fff}
+.bulk-summary{font-size:0.72rem;font-weight:700;margin-bottom:0.5rem}
+.bulk-summary span{display:inline-block;margin-right:12px}
+.bulk-grid{width:100%;border-collapse:collapse;font-size:0.72rem;background:#fff}
+.bulk-grid th{background:var(--black);color:#fff;padding:0.55rem 0.6rem;text-align:left;font-size:0.58rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;position:sticky;top:0;z-index:1}
+.bulk-grid td{padding:4px 6px;border-bottom:1px solid var(--border);vertical-align:middle}
+.bulk-grid input[type=text],.bulk-grid select{width:100%;padding:5px 6px;border:1px solid transparent;font-family:Montserrat,sans-serif;font-size:0.72rem;background:transparent;outline:none}
+.bulk-grid input[type=text]:focus,.bulk-grid select:focus{border-color:var(--red);background:#fff}
+.bulk-grid tr:hover td{background:var(--off)}
+.bulk-grid tr.done td{background:#f1f8e9;opacity:.75}
+.bulk-grid tr.err td{background:#ffebee}
+.bulk-grid tr.unsure select{border-color:#f2d67e;background:#fffdf3}
+.bulk-grid .src{font-size:0.6rem;color:#999;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bulk-grid .var-note{font-size:0.6rem;color:#1565c0;font-weight:700}
+.tag{display:inline-block;font-size:0.56rem;font-weight:800;padding:2px 6px;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap}
+.tag-new{background:#e8f5e9;color:#2e7d32}.tag-listed{background:#eceff1;color:#546e7a}.tag-maybe{background:#fff3e0;color:#e65100}
+.tag-repeat{background:#eceff1;color:#546e7a}.tag-saved{background:#2e7d32;color:#fff}.tag-error{background:#c62828;color:#fff}
+.bulk-scroll{max-height:62vh;overflow:auto;border:1px solid var(--border)}
+.bulk-footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:1rem}
+.progress{height:6px;background:var(--border);flex:1;min-width:160px}.progress div{height:100%;background:var(--red);width:0;transition:width .2s}
+/* PHONE / TABLET */
+@media (max-width:820px){
+  nav{padding:0 1rem}.wrap{padding:1rem}
+  .grid{grid-template-columns:1fr;gap:1rem}
+  .stats-row{grid-template-columns:repeat(2,1fr)}
+  .card{padding:1.2rem}
+  .tabs{overflow-x:auto}.tab-btn{padding:0.8rem 1rem;white-space:nowrap}
+  .variant-row{grid-template-columns:1fr 1fr;}
+  .products-table .hide-sm{display:none}
+}
 </style>
 </head>
 <body>
@@ -152,15 +208,17 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
   <div class="page-sub">Add and manage your product catalogue</div>
 
   <div class="stats-row">
-    <div class="stat-card"><div class="stat-num" id="s-total">-</div><div class="stat-label">Total Products</div></div>
+    <div class="stat-card"><div class="stat-num" id="s-total">-</div><div class="stat-label">On Website</div></div>
+    <div class="stat-card"><div class="stat-num" id="s-drafts">-</div><div class="stat-label">Hidden Drafts</div></div>
+    <div class="stat-card"><div class="stat-num" id="s-nophoto">-</div><div class="stat-label">Need a Photo</div></div>
     <div class="stat-card"><div class="stat-num" id="s-stock">-</div><div class="stat-label">In Stock</div></div>
-    <div class="stat-card"><div class="stat-num" id="s-cats">-</div><div class="stat-label">Categories</div></div>
-    <div class="stat-card"><div class="stat-num" id="s-photos">-</div><div class="stat-label">Photos Uploaded</div></div>
   </div>
 
   <div class="tabs">
     <button class="tab-btn active" id="tab-btn-add">Add Product</button>
-    <button class="tab-btn" id="tab-btn-url">Add from URL</button>
+    <button class="tab-btn" id="tab-btn-bulk">Bulk Add</button>
+    <!-- Add-from-URL is superseded (see note in the script); its tab is hidden, the panel and code stay. -->
+    <button class="tab-btn" id="tab-btn-url" style="display:none">Add from URL</button>
     <button class="tab-btn" id="tab-btn-list">All Products</button>
   </div>
 
@@ -172,15 +230,8 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
         <h3>Product Details</h3>
         <div class="field"><label>Product Name *</label><input type="text" id="f-name" placeholder="e.g. Aris Contour Smart Ceiling Fan"></div>
         <div class="field"><label>Brand *</label>
-          <select id="f-brand">
-            <option value="">Select brand...</option>
-            <option>Havells</option><option>Legrand</option><option>Atomberg</option>
-            <option>V-Guard</option><option>Nortek</option><option>Indoasian</option>
-            <option>Surya</option><option>Crompton</option><option>Polycab</option>
-            <option>KEI</option><option>Daikin</option><option>Mitsubishi</option>
-            <option>Lloyd</option><option>Samsung</option><option>Blue Star</option>
-            <option>Celfrost</option><option>Sujata</option><option>Cello</option><option>Other</option>
-          </select>
+          <input type="text" id="f-brand" list="brand-list" placeholder="Start typing, e.g. Havells" autocomplete="off">
+          <datalist id="brand-list"></datalist>
         </div>
         <div class="field"><label>Category *</label>
           <select id="f-cat"></select>
@@ -194,6 +245,13 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
             <label class="toggle"><input type="checkbox" id="f-stock" checked><span class="toggle-slider"></span></label>
           </div>
         </div>
+        <div class="field draft-only" style="display:none">
+          <div class="toggle-row">
+            <span class="toggle-label">Show on website</span>
+            <label class="toggle"><input type="checkbox" id="f-published" checked><span class="toggle-slider"></span></label>
+          </div>
+          <p class="hint">Off keeps it as a hidden draft until you publish it from All Products.</p>
+        </div>
       </div>
 
       <div style="display:flex;flex-direction:column;gap:1.5rem">
@@ -205,7 +263,7 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
             + Click to add photos
             <input type="file" id="photo-input" accept="image/*" multiple style="display:none" onchange="handlePhotoSelect(this)">
           </div>
-          <p class="hint">You can add multiple photos. First photo is the main image. Click X to remove.</p>
+          <p class="hint">Click, drop photos here, or take one with the phone camera. First photo is the main image. Photos are shrunk before upload, so they go up fast.</p>
           <div class="upload-progress" id="upload-progress"></div>
         </div>
 
@@ -221,9 +279,60 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
     </div>
 
     <div style="max-width:580px;margin-top:1.5rem">
-      <button class="btn-save" id="save-product-btn">Save Product</button>
+      <div class="save-row">
+        <button class="btn-save" id="save-product-btn">Save Product</button>
+        <button class="btn-save alt" id="save-next-btn" title="Saves, then keeps brand and category for the next product">Save &amp; Add Next</button>
+      </div>
       <button class="btn-cancel-edit" id="cancel-edit-btn">Cancel Edit</button>
       <div class="msg" id="save-msg"></div>
+    </div>
+  </div>
+
+  <!-- BULK ADD TAB -->
+  <div class="tab-panel" id="tab-bulk">
+    <div id="bulk-mode-note"></div>
+    <div class="card">
+      <h3>1. Paste your stock list</h3>
+      <p class="hint" style="margin-bottom:0.8rem">Copy the cells straight from Excel, a Tally stock summary or the ShopManager list and paste below, or open a CSV file. A header row with columns like Item Name, Company, Group, MRP, Qty is read automatically; without one, each line is a product name. Purchase rates are never used as prices.</p>
+      <div class="field" style="margin-bottom:0"><textarea id="bulk-paste" style="height:150px" placeholder="Item Name&#9;Company&#9;Group&#9;Qty&#10;HAV.FAN -1200MM ENTICER PEARL WHITE GOLD&#9;HAVELLS&#9;HAVELLS FAN&#9;3&#10;408696 DX3 MCB FP C 16A&#9;LEGRAND&#9;LEGRAND DX3&#9;1"></textarea></div>
+      <div class="bulk-input-row">
+        <button class="btn-fetch" id="bulk-read-btn" style="margin-top:0">Read List</button>
+        <label class="btn-file">Open CSV / TXT file<input type="file" id="bulk-file" accept=".csv,.tsv,.txt,text/csv,text/plain" style="display:none"></label>
+        <span class="hint" id="bulk-read-info" style="margin-top:0"></span>
+      </div>
+    </div>
+
+    <div class="card" id="bulk-review-card" style="display:none;margin-top:1.5rem">
+      <h3>2. Check and add</h3>
+      <div class="bulk-summary" id="bulk-summary"></div>
+      <div class="bulk-tools">
+        <input type="text" id="bulk-filter" placeholder="Filter rows, e.g. fan, legrand, mcb">
+        <select id="bulk-show">
+          <option value="new">New only</option>
+          <option value="all">All rows</option>
+          <option value="check">Category to check</option>
+          <option value="selected">Ticked</option>
+          <option value="listed">Already on site</option>
+          <option value="failed">Failed</option>
+        </select>
+        <button class="btn-small" id="bulk-tick-visible">Tick shown</button>
+        <button class="btn-small" id="bulk-untick-visible">Untick shown</button>
+      </div>
+      <div class="bulk-tools">
+        <span class="hint" style="margin:0">For ticked rows:</span>
+        <select id="bulk-set-cat"><option value="">Set category...</option></select>
+        <input type="text" id="bulk-set-brand" list="brand-list" placeholder="Set brand..." style="flex:0 1 160px">
+        <button class="btn-small" id="bulk-apply-brand">Apply brand</button>
+        <select id="bulk-set-stock"><option value="">Set stock...</option><option value="1">In stock</option><option value="0">Out of stock</option></select>
+        <button class="btn-small" id="bulk-merge-btn" title="Make one product whose sizes or colours are the ticked rows">Merge as variants</button>
+      </div>
+      <div class="bulk-scroll"><table class="bulk-grid" id="bulk-grid"></table></div>
+      <div class="hint" id="bulk-more"></div>
+      <div class="bulk-footer">
+        <button class="btn-save" id="bulk-add-btn" style="width:auto;padding:1rem 1.6rem;margin-top:0">Add ticked products</button>
+        <div class="progress"><div id="bulk-progress"></div></div>
+        <span class="hint" id="bulk-progress-text" style="margin-top:0"></span>
+      </div>
     </div>
   </div>
 
@@ -289,12 +398,16 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
   <div class="tab-panel" id="tab-list">
     <div class="search-row">
       <input type="text" id="product-search" placeholder="Search by name, brand or category...">
-      <button class="btn-editmode" id="edit-mode-btn">Edit mode: OFF</button>
+      <button class="btn-editmode" id="edit-mode-btn">Select mode: OFF</button>
     </div>
+    <div class="chips" id="list-chips"></div>
+    <input type="file" id="quick-photo-input" accept="image/*" style="display:none">
     <div class="bulk-bar" id="bulk-bar" style="display:none">
       <span class="count" id="bulk-count">0 selected</span>
-      <div style="display:flex;gap:8px">
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
         <button class="btn-clearsel" id="bulk-clear-btn">Clear selection</button>
+        <button class="btn-pub draft-only" id="bulk-pub-btn" style="display:none">Publish selected</button>
+        <button class="btn-hide draft-only" id="bulk-hide-btn" style="display:none">Hide selected</button>
         <button class="btn-bulkdel" id="bulk-del-btn">Delete selected</button>
       </div>
     </div>
@@ -304,6 +417,7 @@ nav{background:var(--black);padding:0 2rem;height:60px;display:flex;align-items:
   </div>
 </div>
 
+<script src="bulk-import.js"></script>
 <script>
 var SURL = "https://dnmzzckeuctnkqbphwdg.supabase.co";
 var SKEY = "sb_publishable_TkuJuy1AF1wixYRIPCh2WA_U8A-Pxn3";
@@ -326,9 +440,11 @@ var SCRAPE_URL = "http://localhost:7842";
 // apart the way the old free-text "Add from URL" field could (that's how
 // "APPLIANCES" vs "Appliances" ended up as two separate categories on the
 // live site -- nothing stopped a typo or case variant from being saved).
-var CATEGORIES = ["Fans","Lights and LEDs","Fancy and Outdoor Lamps","Wires and Cables",
-  "Switches and Sockets","Switchgear and Industrial","Modular and Pipes",
-  "ACs and Freezers","Geysers","Appliances"];
+// These are the category names the website actually understands (catalogue.js /
+// generate_product_pages.py). The old list had "Switches and Sockets",
+// "Switchgear and Industrial", "Fancy and Outdoor Lamps" and "Modular and Pipes",
+// which the site doesn't map, so those products showed under Appliances.
+var CATEGORIES = EEBulk.CATEGORIES.slice();
 var CAT_OTHER = "__other__";
 
 function populateCategorySelect(sel) {
@@ -391,6 +507,20 @@ function normalizeCategory(raw) {
 
 populateCategorySelect(document.getElementById("f-cat"));
 populateCategorySelect(document.getElementById("p-cat"));
+(function fillBrands() {
+  var dl = document.getElementById("brand-list");
+  EEBulk.BRAND_NAMES.forEach(function(b) { var o = document.createElement("option"); o.value = b; dl.appendChild(o); });
+})();
+
+// DRAFTS is true when the admin-products function supports hidden drafts
+// (listProducts / setPublished). Until that version is deployed the panel works
+// exactly as before and every save goes straight onto the website.
+var DRAFTS = false;
+function setDraftMode(on) {
+  DRAFTS = on;
+  document.querySelectorAll(".draft-only").forEach(function(el) { el.style.display = on ? "" : "none"; });
+  renderBulkModeNote();
+}
 wireCategoryField("f-cat", "f-cat-other");
 wireCategoryField("p-cat", "p-cat-other");
 
@@ -487,11 +617,12 @@ function switchTab(tab) {
   document.querySelectorAll(".tab-panel").forEach(function(p) { p.classList.remove("active"); });
   document.getElementById("tab-btn-" + tab).classList.add("active");
   document.getElementById("tab-" + tab).classList.add("active");
-  if (tab === "list") loadProducts();
+  if (tab === "list" || tab === "bulk") loadProducts();
   if (tab === "url") checkServer();
 }
 document.getElementById("tab-btn-add").addEventListener("click", function(){ switchTab("add"); });
 document.getElementById("tab-btn-url").addEventListener("click", function(){ switchTab("url"); });
+document.getElementById("tab-btn-bulk").addEventListener("click", function(){ switchTab("bulk"); });
 document.getElementById("tab-btn-list").addEventListener("click", function(){ switchTab("list"); });
 
 /* ── ADD FROM URL: server check ──
@@ -780,8 +911,12 @@ document.getElementById("bulk-save-all-btn").addEventListener("click", async fun
 
 /* ── PHOTOS (Add Product tab) ── */
 function handlePhotoSelect(input) {
-  var files = Array.from(input.files);
-  files.forEach(function(file) {
+  addPhotoFiles(Array.from(input.files));
+  input.value = "";
+}
+
+function addPhotoFiles(files) {
+  files.filter(function(f){ return /^image\//.test(f.type); }).forEach(function(file) {
     var reader = new FileReader();
     reader.onload = function(e) {
       pendingPhotos.push({ file: file, previewUrl: e.target.result, uploaded_url: null });
@@ -789,7 +924,6 @@ function handlePhotoSelect(input) {
     };
     reader.readAsDataURL(file);
   });
-  input.value = "";
 }
 
 function renderPhotosGrid() {
@@ -810,12 +944,48 @@ function renderPhotosGrid() {
   });
 }
 
+// Phone photos are 3-6 MB; the website shows them at most ~1000px wide. Shrinking
+// to 1600px JPEG in the browser first makes each upload ~10-20x smaller, which
+// is most of the waiting on the shop connection. Falls back to the original file
+// if the browser can't decode it.
+var MAX_PHOTO_EDGE = 1600, PHOTO_QUALITY = 0.82;
+async function compressImage(file) {
+  try {
+    if (!/^image\/(jpeg|png|webp|heic|heif)/i.test(file.type) || file.type === "image/gif") return file;
+    var bmp = await createImageBitmap(file);
+    var scale = Math.min(1, MAX_PHOTO_EDGE / Math.max(bmp.width, bmp.height));
+    var w = Math.round(bmp.width * scale), h = Math.round(bmp.height * scale);
+    var canvas = document.createElement("canvas");
+    canvas.width = w; canvas.height = h;
+    var ctx = canvas.getContext("2d");
+    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h); // PNG transparency -> white, like the site cards
+    ctx.drawImage(bmp, 0, 0, w, h);
+    if (bmp.close) bmp.close();
+    var blob = await new Promise(function(res) { canvas.toBlob(res, "image/jpeg", PHOTO_QUALITY); });
+    if (!blob || blob.size >= file.size) return file;
+    return new File([blob], file.name.replace(/\.[^.]+$/, "") + ".jpg", { type: "image/jpeg" });
+  } catch (e) { return file; }
+}
+
 async function uploadPhoto(file) {
-  var ext = file.name.split(".").pop();
+  file = await compressImage(file);
+  var ext = (file.name.split(".").pop() || "jpg").toLowerCase();
   var filename = Date.now() + "_" + Math.random().toString(36).substr(2,6) + "." + ext;
   var dataBase64 = await fileToBase64(file);
   var data = await callFn({ action: "uploadImage", path: filename, contentType: file.type || "image/jpeg", dataBase64: dataBase64 });
   return data.url;
+}
+
+// Runs tasks with a small concurrency limit; returns results in input order.
+async function runPool(items, limit, worker) {
+  var results = new Array(items.length), next = 0;
+  async function lane() {
+    while (next < items.length) { var i = next++; results[i] = await worker(items[i], i); }
+  }
+  var lanes = [];
+  for (var k = 0; k < Math.min(limit, items.length); k++) lanes.push(lane());
+  await Promise.all(lanes);
+  return results;
 }
 
 /* ── VARIANTS ── */
@@ -889,9 +1059,9 @@ function getVariants() {
 }
 
 /* ── SAVE (create or update) ── */
-async function saveProduct() {
+async function saveProduct(keepNext) {
   var name  = document.getElementById("f-name").value.trim();
-  var brand = document.getElementById("f-brand").value;
+  var brand = EEBulk.canonicalBrand(document.getElementById("f-brand").value);
   var cat   = getCategoryValue("f-cat", "f-cat-other");
   var spec  = document.getElementById("f-spec").value.trim();
   var price = document.getElementById("f-price").value.trim();
@@ -899,8 +1069,11 @@ async function saveProduct() {
 
   if (!name || !brand || !cat) { showMsg("save-msg","error","Please fill Name, Brand and Category."); return; }
 
+  var published = !DRAFTS || document.getElementById("f-published").checked;
+  var keepBrand = brand, keepCat = cat, wasEditing = !!editingProductId;
   var btn = document.getElementById("save-product-btn");
-  btn.disabled = true; btn.textContent = editingProductId ? "Updating..." : "Saving...";
+  var nextBtn = document.getElementById("save-next-btn");
+  btn.disabled = true; nextBtn.disabled = true; btn.textContent = editingProductId ? "Updating..." : "Saving...";
 
   try {
     var pid;
@@ -909,7 +1082,9 @@ async function saveProduct() {
 
     if (editingProductId) {
       pid = editingProductId;
-      await callFn({ action: "updateProduct", id: pid, product: { Name: name, Brand: brand, Category: cat, Spec: spec, Price: price, in_stock: stock } });
+      var upd = { Name: name, Brand: brand, Category: cat, Spec: spec, Price: price, in_stock: stock };
+      if (DRAFTS) upd.is_published = published;
+      await callFn({ action: "updateProduct", id: pid, product: upd });
 
       // Remove photos the user deleted from the existing set
       var currentIds = pendingPhotos.filter(function(p){ return p.existingId; }).map(function(p){ return p.existingId; });
@@ -920,21 +1095,22 @@ async function saveProduct() {
         }
       }
     } else {
-      var saved = await callFn({ action: "insertProduct", product: { Name: name, Brand: brand, Category: cat, Spec: spec, Price: price, Photo_url: "", in_stock: stock } });
+      var ins = { Name: name, Brand: brand, Category: cat, Spec: spec, Price: price, Photo_url: "", in_stock: stock };
+      if (DRAFTS) ins.is_published = published;
+      var saved = await callFn({ action: "insertProduct", product: ins });
       pid = saved.product.id;
     }
 
     // Upload any newly added photo files
     var progress = document.getElementById("upload-progress");
     var newPhotos = pendingPhotos.filter(function(p){ return p.file; });
-    var uploadedUrls = [];
-    for (var i = 0; i < newPhotos.length; i++) {
-      progress.textContent = "Uploading photo " + (i+1) + " of " + newPhotos.length + "...";
-      try {
-        var url = await uploadPhoto(newPhotos[i].file);
-        uploadedUrls.push(url);
-      } catch(e) { console.warn("Photo " + (i+1) + " failed:", e); }
-    }
+    var doneCount = 0, failedPhotos = 0;
+    if (newPhotos.length) progress.textContent = "Uploading " + newPhotos.length + " photo(s)...";
+    // Three at a time, kept in the order they were added so the first stays the main photo.
+    var uploadedUrls = (await runPool(newPhotos, 3, async function(ph) {
+      try { var u = await uploadPhoto(ph.file); doneCount++; progress.textContent = "Uploaded " + doneCount + " of " + newPhotos.length + " photo(s)..."; return u; }
+      catch(e) { failedPhotos++; console.warn("Photo failed:", e); return null; }
+    })).filter(Boolean);
 
     if (uploadedUrls.length > 0) {
       var startOrder = keptExistingUrls.length;
@@ -956,16 +1132,24 @@ async function saveProduct() {
     await callFn({ action: "replaceVariants", product_id: pid, variants: varRecords });
 
     progress.textContent = "";
-    showMsg("save-msg","success", editingProductId ? "Product updated!" : "Product saved with " + uploadedUrls.length + " photo(s) and " + variants.length + " variant(s)!");
+    var where = DRAFTS && !published ? " as a hidden draft" : "";
+    var msg = (wasEditing ? "Product updated" : "Product saved" + where + " with " + uploadedUrls.length + " photo(s) and " + variants.length + " variant(s)") +
+      (failedPhotos ? ". " + failedPhotos + " photo(s) failed, add them again from Edit." : "!");
+    showMsg("save-msg", failedPhotos ? "error" : "success", msg);
     exitEditMode();
     resetForm();
-    loadStats();
+    if (keepNext) {
+      // Same brand and category are the usual next product (e.g. the next fan colour).
+      document.getElementById("f-brand").value = keepBrand;
+      setCategoryValue("f-cat", "f-cat-other", keepCat);
+      document.getElementById("f-name").focus();
+    }
     loadProducts();
 
   } catch(e) {
     showMsg("save-msg","error","Error: " + e.message);
   }
-  btn.disabled = false; btn.textContent = editingProductId ? "Update Product" : "Save Product";
+  btn.disabled = false; nextBtn.disabled = false; btn.textContent = editingProductId ? "Update Product" : "Save Product";
 }
 
 function resetForm() {
@@ -973,6 +1157,7 @@ function resetForm() {
   document.getElementById("f-brand").value = "";
   setCategoryValue("f-cat", "f-cat-other", "");
   document.getElementById("f-stock").checked = true;
+  document.getElementById("f-published").checked = true;
   document.getElementById("photo-input").value = "";
   document.getElementById("variants-list").innerHTML = "";
   pendingPhotos = []; variantCount = 0;
@@ -1008,15 +1193,22 @@ async function editProduct(id) {
   document.getElementById("f-spec").value = p.Spec || "";
   document.getElementById("f-price").value = p.Price || "";
   document.getElementById("f-stock").checked = !!p.in_stock;
+  document.getElementById("f-published").checked = p.is_published !== false;
 
   // load existing photos
   pendingPhotos = [];
   document.getElementById("variants-list").innerHTML = ""; variantCount = 0;
+  var extras = null;
+  if (DRAFTS) { try { extras = await callFn({ action: "getProductExtras", id: id }); } catch(e) { extras = null; } }
   try {
-    var pr = await fetch(SURL + "/rest/v1/product_images?product_id=eq." + id + "&order=sort_order.asc", {
-      headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN }
-    });
-    var imgs = await pr.json();
+    var imgs;
+    if (extras) imgs = extras.images;
+    else {
+      var pr = await fetch(SURL + "/rest/v1/product_images?product_id=eq." + id + "&order=sort_order.asc", {
+        headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN }
+      });
+      imgs = await pr.json();
+    }
     window._editOrigPhotoIds = (imgs || []).map(function(i){ return i.id; });
     (imgs || []).forEach(function(img) {
       pendingPhotos.push({ existingId: img.id, previewUrl: img.image_url });
@@ -1026,10 +1218,14 @@ async function editProduct(id) {
 
   // load existing variants
   try {
-    var vr = await fetch(SURL + "/rest/v1/product_variants?product_id=eq." + id, {
-      headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN }
-    });
-    var vars = await vr.json();
+    var vars;
+    if (extras) vars = extras.variants;
+    else {
+      var vr = await fetch(SURL + "/rest/v1/product_variants?product_id=eq." + id, {
+        headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN }
+      });
+      vars = await vr.json();
+    }
     (vars || []).forEach(function(v) { addVariantRow(v); });
   } catch(e) {}
 
@@ -1042,38 +1238,112 @@ async function editProduct(id) {
    pendingPhotos regardless of whether it's a file or an existingId entry. */
 
 /* ── LIST + SEARCH ── */
+var listFilter = "all"; // all | live | drafts | nophoto | noprice | out
+
+// One fetch serves the table, the stats, the variant picklist and Bulk Add's
+// "already on site" check. Tries the draft-aware function first; falls back to
+// the public table (published rows only) on the current live function.
+var productsLoading = null, productsLoaded = false;
 async function loadProducts() {
-  var res = await fetch(SURL + "/rest/v1/products?select=*&order=id.desc", {
-    headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN }
-  });
-  allProducts = await res.json();
-  renderProductsTable(allProducts);
-  refreshProductPicklist();
+  if (productsLoading) return productsLoading;
+  productsLoading = (async function() {
+    try {
+      var data = await callFn({ action: "listProducts" });
+      allProducts = data.products || [];
+      if (!DRAFTS) setDraftMode(true);
+    } catch (e) {
+      if (DRAFTS && !/Unknown action/i.test(e.message)) throw e;
+      var res = await fetch(SURL + "/rest/v1/products?select=*&order=id.desc", {
+        headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN }
+      });
+      allProducts = await res.json();
+      if (!Array.isArray(allProducts)) allProducts = [];
+      if (DRAFTS) setDraftMode(false);
+    }
+    productsLoaded = true;
+    renderList();
+    refreshProductPicklist();
+    loadStats();
+    if (typeof bulkRecheckListed === "function") bulkRecheckListed();
+  })();
+  try { await productsLoading; } finally { productsLoading = null; }
 }
+
+function isLive(p) { return p.is_published !== false; }
+function needsPhoto(p) { return !p.Photo_url; }
+function needsPrice(p) { return !String(p.Price || "").replace(/[^0-9]/g, ""); }
+
+var FILTERS = [
+  ["all", "All", function() { return true; }],
+  ["live", "On website", isLive],
+  ["drafts", "Hidden drafts", function(p) { return !isLive(p); }],
+  ["nophoto", "Need photo", needsPhoto],
+  ["noprice", "Need price", needsPrice],
+  ["out", "Out of stock", function(p) { return !p.in_stock; }]
+];
+
+function filteredProducts() {
+  var q = document.getElementById("product-search").value.trim().toLowerCase();
+  var f = FILTERS.filter(function(x) { return x[0] === listFilter; })[0] || FILTERS[0];
+  return allProducts.filter(function(p) {
+    if (!f[2](p)) return false;
+    if (!q) return true;
+    return (p.Name||"").toLowerCase().indexOf(q) !== -1 || (p.Brand||"").toLowerCase().indexOf(q) !== -1 ||
+      (p.Category||"").toLowerCase().indexOf(q) !== -1 || String(p.id) === q;
+  });
+}
+
+function renderChips() {
+  var wrap = document.getElementById("list-chips");
+  wrap.innerHTML = "";
+  FILTERS.forEach(function(f) {
+    if ((f[0] === "drafts" || f[0] === "live") && !DRAFTS) return;
+    var b = document.createElement("button");
+    b.className = "chip" + (listFilter === f[0] ? " on" : "");
+    b.innerHTML = escHtml(f[1]) + '<span class="n">' + allProducts.filter(f[2]).length + "</span>";
+    b.addEventListener("click", function() { listFilter = f[0]; renderList(); });
+    wrap.appendChild(b);
+  });
+}
+
+function renderList() { renderChips(); renderProductsTable(filteredProducts()); }
 
 async function toggleStock(id, current) {
   var newVal = !current;
   await callFn({ action: "updateProduct", id: id, product: { in_stock: newVal } });
   var p = allProducts.find(function(x){ return String(x.id) === String(id); });
   if (p) p.in_stock = newVal;
-  var q = document.getElementById("product-search").value.trim().toLowerCase();
-  renderProductsTable(q ? allProducts.filter(function(x){
-    return (x.Name||"").toLowerCase().indexOf(q)!==-1 || (x.Brand||"").toLowerCase().indexOf(q)!==-1 || (x.Category||"").toLowerCase().indexOf(q)!==-1;
-  }) : allProducts);
-  loadStats();
+  renderList(); loadStats();
+}
+
+async function togglePublished(id) {
+  var p = allProducts.find(function(x){ return String(x.id) === String(id); });
+  if (!p || !DRAFTS) return;
+  var to = !isLive(p);
+  if (to && !confirm("Show \"" + (p.Name || "") + "\" on the website now?")) return;
+  await callFn({ action: "setPublished", ids: [p.id], published: to });
+  p.is_published = to;
+  renderList(); loadStats();
 }
 
 function renderProductsTable(data) {
   var list = document.getElementById("products-list");
-  if (!data.length) { list.innerHTML = "<div class='empty-table'>No products found.</div>"; return; }
+  if (!data.length) { list.innerHTML = "<div class='empty-table'>No products found.</div>"; updateBulkBar(); return; }
   var checkTh = listEditMode ? "<th class='chk-cell'><input type='checkbox' id='select-all-chk'></th>" : "";
-  var html = "<table class='products-table'><thead><tr>" + checkTh + "<th>Photo</th><th>Name</th><th>Brand</th><th>Category</th><th>Price</th><th>Stock</th><th></th></tr></thead><tbody>";
+  var html = "<table class='products-table'><thead><tr>" + checkTh + "<th>Photo</th><th>Name</th><th class='hide-sm'>Brand</th><th class='hide-sm'>Category</th><th>Price</th><th>Stock</th><th></th></tr></thead><tbody>";
   data.forEach(function(p) {
-    var photo = p.Photo_url ? "<img class='prod-photo' src='" + p.Photo_url + "' alt=''>" : "<div class='prod-photo-ph'>&#128247;</div>";
-    var stock = "<span class='stock-badge " + (p.in_stock ? "stock-yes" : "stock-no") + "' onclick='toggleStock(\"" + p.id + "\"," + !!p.in_stock + ")' title='Click to toggle'>" + (p.in_stock ? "In Stock" : "Out") + "</span>";
-    var chkCell = listEditMode ? "<td class='chk-cell'><input type='checkbox' class='row-chk' data-id='" + p.id + "'" + (selectedProductIds[p.id] ? " checked" : "") + "></td>" : "";
-    var actions = listEditMode ? "<button class='btn-edit' onclick='editProduct(" + p.id + ")'>Edit</button><button class='btn-del' onclick='deleteProduct(" + p.id + ")'>Delete</button>" : "";
-    html += "<tr>" + chkCell + "<td>" + photo + "</td><td><strong>" + (p.Name||"") + "</strong><br><span style='color:#999;font-size:0.65rem'>" + (p.Spec||"").substring(0,50) + "</span></td><td>" + (p.Brand||"") + "</td><td style='font-size:0.65rem'>" + (p.Category||"") + "</td><td style='font-size:0.72rem;font-weight:700'>" + (p.Price||"-") + "</td><td>" + stock + "</td><td>" + actions + "</td></tr>";
+    var id = escHtml(p.id);
+    // Product text came from scraped pages and pasted lists in the past -- always escape it.
+    var photo = p.Photo_url ? "<img class='prod-photo' src='" + escHtml(p.Photo_url) + "' alt='' loading='lazy'>" : "<div class='prod-photo-ph'>&#128247;</div>";
+    var stock = "<span class='stock-badge " + (p.in_stock ? "stock-yes" : "stock-no") + "' data-act='stock' data-id='" + id + "' title='Click to toggle'>" + (p.in_stock ? "In Stock" : "Out") + "</span>";
+    var pub = DRAFTS ? "<br><span class='pub-badge " + (isLive(p) ? "pub-live" : "pub-draft") + "' data-act='pub' data-id='" + id + "' title='Click to " + (isLive(p) ? "hide" : "publish") + "'>" + (isLive(p) ? "On website" : "Hidden draft") + "</span>" : "";
+    var chkCell = listEditMode ? "<td class='chk-cell'><input type='checkbox' class='row-chk' data-id='" + id + "'" + (selectedProductIds[p.id] ? " checked" : "") + "></td>" : "";
+    var actions = "<button class='btn-photo' data-act='photo' data-id='" + id + "' title='Add a photo'>+ Photo</button>" +
+      "<button class='btn-edit' data-act='edit' data-id='" + id + "'>Edit</button>" +
+      (listEditMode ? "<button class='btn-del' data-act='del' data-id='" + id + "'>Delete</button>" : "");
+    html += "<tr>" + chkCell + "<td>" + photo + "</td><td><strong>" + escHtml(p.Name) + "</strong><br><span style='color:#999;font-size:0.65rem'>" + escHtml((p.Spec||"").substring(0,50)) + "</span>" + pub +
+      "</td><td class='hide-sm'>" + escHtml(p.Brand) + "</td><td class='hide-sm' style='font-size:0.65rem'>" + escHtml(p.Category) + "</td><td style='font-size:0.72rem;font-weight:700'>" + (escHtml(p.Price) || "-") +
+      "</td><td>" + stock + "</td><td style='white-space:nowrap'>" + actions + "</td></tr>";
   });
   html += "</tbody></table>";
   list.innerHTML = html;
@@ -1093,10 +1363,8 @@ function renderProductsTable(data) {
     }
     document.querySelectorAll(".row-chk").forEach(function(chk) {
       chk.addEventListener("change", function() {
-        var id = chk.dataset.id;
-        // ids may be numeric or uuid — match against the actual key type in allProducts
-        var match = allProducts.find(function(p){ return String(p.id) === String(id); });
-        var key = match ? match.id : id;
+        var match = allProducts.find(function(p){ return String(p.id) === String(chk.dataset.id); });
+        var key = match ? match.id : chk.dataset.id;
         if (chk.checked) selectedProductIds[key] = true; else delete selectedProductIds[key];
         updateBulkBar();
       });
@@ -1104,6 +1372,45 @@ function renderProductsTable(data) {
   }
   updateBulkBar();
 }
+
+// One delegated click handler instead of inline onclick strings built from data.
+document.getElementById("products-list").addEventListener("click", function(e) {
+  var el = e.target.closest("[data-act]");
+  if (!el) return;
+  var p = allProducts.find(function(x){ return String(x.id) === String(el.dataset.id); });
+  if (!p) return;
+  var act = el.dataset.act;
+  if (act === "stock") toggleStock(p.id, !!p.in_stock);
+  else if (act === "pub") togglePublished(p.id);
+  else if (act === "edit") editProduct(p.id);
+  else if (act === "del") deleteProduct(p.id);
+  else if (act === "photo") { quickPhotoFor = p.id; document.getElementById("quick-photo-input").click(); }
+});
+
+// "+ Photo" on a row: pick one photo, it is shrunk, uploaded, added to the
+// product's gallery and becomes the main photo if the product has none.
+var quickPhotoFor = null;
+document.getElementById("quick-photo-input").addEventListener("change", async function() {
+  var file = this.files[0]; this.value = "";
+  var p = allProducts.find(function(x){ return String(x.id) === String(quickPhotoFor); });
+  if (!file || !p) return;
+  var btn = document.querySelector("[data-act='photo'][data-id='" + String(p.id).replace(/'/g, "") + "']");
+  if (btn) { btn.disabled = true; btn.textContent = "Uploading..."; }
+  try {
+    var url = await uploadPhoto(file);
+    var order = 0;
+    if (p.Photo_url) {
+      var extras = DRAFTS ? await callFn({ action: "getProductExtras", id: p.id }) : null;
+      order = extras ? extras.images.length : 99;
+    }
+    await callFn({ action: "insertImages", records: [{ product_id: p.id, image_url: url, sort_order: order }] });
+    if (!p.Photo_url) { await callFn({ action: "updateProduct", id: p.id, product: { Photo_url: url } }); p.Photo_url = url; }
+    renderList(); loadStats();
+  } catch (e) {
+    alert("Photo upload failed: " + e.message);
+    if (btn) { btn.disabled = false; btn.textContent = "+ Photo"; }
+  }
+});
 
 function updateBulkBar() {
   var ids = Object.keys(selectedProductIds).filter(function(k){ return selectedProductIds[k]; });
@@ -1119,63 +1426,297 @@ function updateBulkBar() {
 
 document.getElementById("edit-mode-btn").addEventListener("click", function() {
   listEditMode = !listEditMode;
-  this.textContent = "Edit mode: " + (listEditMode ? "ON" : "OFF");
+  this.textContent = "Select mode: " + (listEditMode ? "ON" : "OFF");
   this.classList.toggle("on", listEditMode);
   if (!listEditMode) selectedProductIds = {};
-  renderProductsTable(allProducts.length && document.getElementById("product-search").value.trim() ?
-    allProducts.filter(function(p){
-      var q = document.getElementById("product-search").value.trim().toLowerCase();
-      return (p.Name||"").toLowerCase().indexOf(q)!==-1 || (p.Brand||"").toLowerCase().indexOf(q)!==-1 || (p.Category||"").toLowerCase().indexOf(q)!==-1;
-    }) : allProducts);
+  renderList();
 });
 
 document.getElementById("bulk-clear-btn").addEventListener("click", function() {
   selectedProductIds = {};
-  renderProductsTable(allProducts);
+  renderList();
 });
 
+function selectedIds() {
+  return Object.keys(selectedProductIds).filter(function(k){ return selectedProductIds[k]; }).map(function(k) {
+    var m = allProducts.find(function(p){ return String(p.id) === String(k); });
+    return m ? m.id : k;
+  });
+}
+
 document.getElementById("bulk-del-btn").addEventListener("click", async function() {
-  var ids = Object.keys(selectedProductIds).filter(function(k){ return selectedProductIds[k]; });
+  var ids = selectedIds();
   if (!ids.length) return;
   if (!confirm("Delete " + ids.length + " product(s) — and all their photos and variants? This cannot be undone.")) return;
   var btn = this;
   btn.disabled = true; btn.textContent = "Deleting...";
-  await callFn({ action: "deleteProducts", ids: ids });
-  if (ids.some(function(id){ return String(editingProductId) === String(id); })) { exitEditMode(); resetForm(); }
-  selectedProductIds = {};
+  try {
+    await callFn({ action: "deleteProducts", ids: ids });
+    if (ids.some(function(id){ return String(editingProductId) === String(id); })) { exitEditMode(); resetForm(); }
+    selectedProductIds = {};
+  } catch (e) { alert("Delete failed: " + e.message); }
   btn.disabled = false; btn.textContent = "Delete selected";
-  await loadProducts(); loadStats();
+  await loadProducts();
 });
 
-document.getElementById("product-search").addEventListener("input", function() {
-  var q = this.value.trim().toLowerCase();
-  if (!q) { renderProductsTable(allProducts); return; }
-  var filtered = allProducts.filter(function(p) {
-    return (p.Name||"").toLowerCase().indexOf(q) !== -1 ||
-           (p.Brand||"").toLowerCase().indexOf(q) !== -1 ||
-           (p.Category||"").toLowerCase().indexOf(q) !== -1;
-  });
-  renderProductsTable(filtered);
-});
+async function setPublishedSelected(published, btn, label) {
+  var ids = selectedIds();
+  if (!ids.length || !DRAFTS) return;
+  if (!confirm((published ? "Show " : "Hide ") + ids.length + " product(s) " + (published ? "on" : "from") + " the website?")) return;
+  btn.disabled = true; btn.textContent = published ? "Publishing..." : "Hiding...";
+  try {
+    // Chunked so a very large selection stays within one request's limits.
+    for (var i = 0; i < ids.length; i += 200) await callFn({ action: "setPublished", ids: ids.slice(i, i + 200), published: published });
+    selectedProductIds = {};
+  } catch (e) { alert("Failed: " + e.message); }
+  btn.disabled = false; btn.textContent = label;
+  await loadProducts();
+}
+document.getElementById("bulk-pub-btn").addEventListener("click", function() { setPublishedSelected(true, this, "Publish selected"); });
+document.getElementById("bulk-hide-btn").addEventListener("click", function() { setPublishedSelected(false, this, "Hide selected"); });
 
-async function loadStats() {
-  var res = await fetch(SURL + "/rest/v1/products?select=*", { headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN } });
-  var data = await res.json();
-  document.getElementById("s-total").textContent = data.length;
-  document.getElementById("s-stock").textContent = data.filter(function(p){return p.in_stock;}).length;
-  var cats = {}; data.forEach(function(p){if(p.Category)cats[p.Category]=1;});
-  document.getElementById("s-cats").textContent = Object.keys(cats).length;
-  var pr = await fetch(SURL + "/rest/v1/product_images?select=id", { headers: { "apikey": SKEY, "Authorization": "Bearer " + AUTH_TOKEN } });
-  var photos = await pr.json();
-  document.getElementById("s-photos").textContent = Array.isArray(photos) ? photos.length : "-";
+document.getElementById("product-search").addEventListener("input", function() { renderList(); });
+
+// Stats come from the product list already in memory; no extra full-table fetch.
+function loadStats() {
+  if (!productsLoaded) return; // numbers appear once the list has loaded, not as a flash of zeros
+  var live = allProducts.filter(isLive);
+  document.getElementById("s-total").textContent = live.length;
+  document.getElementById("s-drafts").textContent = DRAFTS ? allProducts.length - live.length : "-";
+  document.getElementById("s-nophoto").textContent = allProducts.filter(needsPhoto).length;
+  document.getElementById("s-stock").textContent = allProducts.filter(function(p){ return p.in_stock; }).length;
 }
 
 async function deleteProduct(id) {
   if (!confirm("Delete this product and all its photos and variants?")) return;
   await callFn({ action: "deleteProduct", id: id });
   if (editingProductId === id) { exitEditMode(); resetForm(); }
-  loadProducts(); loadStats();
+  loadProducts();
 }
+
+/* ── BULK ADD ──
+   Paste or open a stock list -> rows are cleaned and checked against the
+   catalogue (bulk-import.js) -> review in the grid -> add the ticked rows,
+   four at a time. With draft support they are saved hidden; publish them from
+   All Products once checked. */
+var bulkRows = [];
+var BULK_PAGE = 300;
+var bulkShowLimit = BULK_PAGE;
+
+function renderBulkModeNote() {
+  var el = document.getElementById("bulk-mode-note");
+  if (!el) return;
+  el.className = "notice " + (DRAFTS ? "ok" : "warn");
+  el.textContent = DRAFTS
+    ? "Bulk-added products are saved as hidden drafts. Nothing shows on the website until you publish it from All Products."
+    : "Heads-up: this admin connection has no draft stage yet, so products added here appear on the website straight away (with \"image coming soon\" until a photo is added).";
+  var addBtn = document.getElementById("bulk-add-btn");
+  if (addBtn) addBtn.dataset.mode = DRAFTS ? "draft" : "live";
+  updateBulkSummary();
+}
+
+(function initBulkCategorySelect() {
+  var sel = document.getElementById("bulk-set-cat");
+  CATEGORIES.forEach(function(c) { var o = document.createElement("option"); o.textContent = c; sel.appendChild(o); });
+})();
+
+function bulkRead(text) {
+  var built = EEBulk.buildRows(text, allProducts);
+  bulkRows = built.rows;
+  bulkShowLimit = BULK_PAGE;
+  var info = document.getElementById("bulk-read-info");
+  info.textContent = bulkRows.length ? ("Read " + bulkRows.length + " row(s)" + (built.header ? " using the header row." : ", one product name per line.")) : "Nothing to read. Paste cells or a list of names first.";
+  document.getElementById("bulk-review-card").style.display = bulkRows.length ? "block" : "none";
+  document.getElementById("bulk-show").value = "new";
+  renderBulkGrid();
+}
+
+document.getElementById("bulk-read-btn").addEventListener("click", async function() {
+  if (!allProducts.length) await loadProducts();
+  bulkRead(document.getElementById("bulk-paste").value);
+});
+document.getElementById("bulk-file").addEventListener("change", function() {
+  var file = this.files[0]; this.value = "";
+  if (!file) return;
+  if (/\.xlsx?$/i.test(file.name)) { alert("Excel files can't be opened directly. In Excel, select the cells, copy, and paste them into the box (or Save As CSV)."); return; }
+  var reader = new FileReader();
+  reader.onload = async function() {
+    document.getElementById("bulk-paste").value = reader.result.length > 200000 ? "" : reader.result;
+    if (!allProducts.length) await loadProducts();
+    bulkRead(reader.result);
+  };
+  reader.readAsText(file);
+});
+
+// After the product list reloads, re-mark rows that are now on the site.
+function bulkRecheckListed() {
+  if (!bulkRows.length) return;
+  var have = {};
+  allProducts.forEach(function(p) { have[EEBulk.keyOf(p.Brand, p.Name)] = p.id; });
+  bulkRows.forEach(function(r) {
+    if (r.status === "new" && have[EEBulk.keyOf(r.brand, r.name)] !== undefined && !r.savedId) { r.status = "listed"; r.selected = false; }
+  });
+  renderBulkGrid();
+}
+
+function bulkVisibleRows() {
+  var q = document.getElementById("bulk-filter").value.trim().toLowerCase();
+  var show = document.getElementById("bulk-show").value;
+  return bulkRows.filter(function(r) {
+    if (r.mergedInto !== undefined) return false;
+    if (show === "new" && !(r.status === "new" || r.status === "saved" || r.status === "error")) return false;
+    if (show === "check" && (r.categorySure || r.status === "saved")) return false;
+    if (show === "selected" && !r.selected) return false;
+    if (show === "listed" && !(r.status === "listed" || r.status === "maybe" || r.status === "repeat")) return false;
+    if (show === "failed" && r.status !== "error") return false;
+    if (!q) return true;
+    return (r.name + " " + r.brand + " " + r.category + " " + r.source).toLowerCase().indexOf(q) !== -1;
+  });
+}
+
+var STATUS_TAG = { "new": ["tag-new", "New"], listed: ["tag-listed", "On site"], maybe: ["tag-maybe", "Similar on site"],
+  repeat: ["tag-repeat", "Repeat"], saved: ["tag-saved", "Added"], error: ["tag-error", "Failed"] };
+
+function renderBulkGrid() {
+  var table = document.getElementById("bulk-grid");
+  if (!table) return;
+  var rows = bulkVisibleRows();
+  var shown = rows.slice(0, bulkShowLimit);
+  table.innerHTML = "<thead><tr><th style='width:28px'></th><th>Name on website</th><th style='width:120px'>Brand</th><th style='width:150px'>Category</th><th style='width:80px'>Price</th><th style='width:50px'>Stock</th><th style='width:110px'>Status</th></tr></thead>";
+  var tbody = document.createElement("tbody");
+  shown.forEach(function(r) {
+    var i = bulkRows.indexOf(r);
+    var tr = document.createElement("tr");
+    tr.dataset.i = i;
+    if (r.status === "saved") tr.className = "done";
+    else if (r.status === "error") tr.className = "err";
+    else if (!r.categorySure) tr.className = "unsure";
+    var locked = r.status === "saved";
+    var tag = STATUS_TAG[r.status] || STATUS_TAG["new"];
+    var catOpts = CATEGORIES.map(function(c) { return "<option" + (c === r.category ? " selected" : "") + ">" + escHtml(c) + "</option>"; }).join("");
+    var varNote = r.variants && r.variants.length ? "<div class='var-note'>" + r.variants.length + " variants: " + escHtml(r.variants.map(function(v){ return v.variant_value; }).slice(0, 6).join(", ")) + (r.variants.length > 6 ? "…" : "") + "</div>" : "";
+    tr.innerHTML =
+      "<td><input type='checkbox' data-f='selected'" + (r.selected ? " checked" : "") + (locked ? " disabled" : "") + "></td>" +
+      "<td><input type='text' data-f='name' value='" + escHtml(r.name) + "'" + (locked ? " disabled" : "") + "><div class='src' title='" + escHtml(r.source) + "'>" + escHtml(r.source) + "</div>" + varNote + "</td>" +
+      "<td><input type='text' data-f='brand' list='brand-list' value='" + escHtml(r.brand) + "'" + (locked ? " disabled" : "") + "></td>" +
+      "<td><select data-f='category'" + (locked ? " disabled" : "") + ">" + catOpts + "</select></td>" +
+      "<td><input type='text' data-f='price' value='" + escHtml(r.price) + "' placeholder='Call'" + (locked ? " disabled" : "") + "></td>" +
+      "<td style='text-align:center'><input type='checkbox' data-f='inStock'" + (r.inStock ? " checked" : "") + (locked ? " disabled" : "") + "></td>" +
+      "<td><span class='tag " + tag[0] + "' title='" + escHtml(r.error || "") + "'>" + tag[1] + "</span>" +
+        (r.error ? "<div class='src' title='" + escHtml(r.error) + "'>" + escHtml(r.error) + "</div>" : "") + "</td>";
+    tbody.appendChild(tr);
+  });
+  table.appendChild(tbody);
+  var more = document.getElementById("bulk-more");
+  more.innerHTML = rows.length > shown.length ? "Showing " + shown.length + " of " + rows.length + ". <a href='#' id='bulk-show-more'>Show more</a> or filter above." : "";
+  var link = document.getElementById("bulk-show-more");
+  if (link) link.addEventListener("click", function(e) { e.preventDefault(); bulkShowLimit += BULK_PAGE; renderBulkGrid(); });
+  updateBulkSummary();
+}
+
+// Edits in the grid write straight back to the row objects.
+document.getElementById("bulk-grid").addEventListener("change", function(e) {
+  var f = e.target.dataset.f; if (!f) return;
+  var r = bulkRows[+e.target.closest("tr").dataset.i]; if (!r) return;
+  if (e.target.type === "checkbox") r[f] = e.target.checked; else r[f] = e.target.value.trim();
+  if (f === "category") { r.categorySure = true; e.target.closest("tr").classList.remove("unsure"); }
+  if (f === "brand") r.brand = EEBulk.canonicalBrand(r.brand);
+  updateBulkSummary();
+});
+
+function updateBulkSummary() {
+  var el = document.getElementById("bulk-summary");
+  if (!el || !bulkRows.length) return;
+  var live = bulkRows.filter(function(r){ return r.mergedInto === undefined; });
+  function n(fn) { return live.filter(fn).length; }
+  var ticked = n(function(r){ return r.selected && r.status !== "saved"; });
+  el.innerHTML = "<span>" + n(function(r){ return r.status === "new"; }) + " new</span>" +
+    "<span>" + n(function(r){ return r.status === "listed" || r.status === "maybe" || r.status === "repeat"; }) + " already on site or repeated</span>" +
+    "<span>" + n(function(r){ return !r.categorySure && r.status !== "saved"; }) + " category to check</span>" +
+    "<span>" + n(function(r){ return r.status === "saved"; }) + " added</span>" +
+    "<span>" + ticked + " ticked</span>";
+  var addBtn = document.getElementById("bulk-add-btn");
+  if (addBtn && !addBtn.disabled) addBtn.textContent = ticked ? (DRAFTS ? "Add " + ticked + " as hidden drafts" : "Add " + ticked + " to website") : "Tick products to add";
+}
+
+["bulk-filter", "bulk-show"].forEach(function(id) {
+  document.getElementById(id).addEventListener(id === "bulk-filter" ? "input" : "change", function() { bulkShowLimit = BULK_PAGE; renderBulkGrid(); });
+});
+document.getElementById("bulk-tick-visible").addEventListener("click", function() {
+  bulkVisibleRows().forEach(function(r) { if (r.status !== "saved") r.selected = true; }); renderBulkGrid();
+});
+document.getElementById("bulk-untick-visible").addEventListener("click", function() {
+  bulkVisibleRows().forEach(function(r) { r.selected = false; }); renderBulkGrid();
+});
+function tickedRows() { return bulkRows.filter(function(r) { return r.selected && r.status !== "saved" && r.mergedInto === undefined; }); }
+document.getElementById("bulk-set-cat").addEventListener("change", function() {
+  var v = this.value; this.value = ""; if (!v) return;
+  tickedRows().forEach(function(r) { r.category = v; r.categorySure = true; }); renderBulkGrid();
+});
+document.getElementById("bulk-apply-brand").addEventListener("click", function() {
+  var v = EEBulk.canonicalBrand(document.getElementById("bulk-set-brand").value); if (!v) return;
+  tickedRows().forEach(function(r) { r.brand = v; }); renderBulkGrid();
+});
+document.getElementById("bulk-set-stock").addEventListener("change", function() {
+  var v = this.value; this.value = ""; if (v === "") return;
+  tickedRows().forEach(function(r) { r.inStock = v === "1"; }); renderBulkGrid();
+});
+document.getElementById("bulk-merge-btn").addEventListener("click", function() {
+  var rows = tickedRows();
+  if (rows.length < 2) { alert("Tick two or more rows of the same product (e.g. one fan in several colours) first."); return; }
+  var type = prompt("These " + rows.length + " rows become one product. What differs between them? Type size, colour or model.", "size");
+  if (!type) return;
+  type = type.trim().toLowerCase().replace("color", "colour");
+  if (["size", "colour", "model"].indexOf(type) === -1) type = "model";
+  var merged = EEBulk.mergeAsVariants(rows, type);
+  var name = prompt("Name for the combined product:", merged.name);
+  if (!name) return;
+  merged.name = name.trim();
+  var at = bulkRows.indexOf(rows[0]);
+  rows.forEach(function(r) { r.mergedInto = at; r.selected = false; });
+  bulkRows.splice(at, 0, merged);
+  // Indices after the insert point moved by one; mergedInto only marks, so that's fine.
+  renderBulkGrid();
+});
+
+document.getElementById("bulk-add-btn").addEventListener("click", async function() {
+  var rows = tickedRows().filter(function(r) { return r.name; });
+  if (!rows.length) return;
+  var missing = rows.filter(function(r) { return !r.brand || !r.category; });
+  if (missing.length) { alert(missing.length + " ticked row(s) have no brand. Set a brand for them first (use \"Apply brand\")."); return; }
+  var question = DRAFTS
+    ? "Save " + rows.length + " product(s) as hidden drafts? They won't show on the website until you publish them."
+    : "Add " + rows.length + " product(s) to the LIVE website now? They will show straight away, with \"image coming soon\" until photos are added.";
+  if (!confirm(question)) return;
+
+  var btn = this; btn.disabled = true;
+  var bar = document.getElementById("bulk-progress"), txt = document.getElementById("bulk-progress-text");
+  var done = 0, failed = 0;
+  function tick() {
+    bar.style.width = Math.round((done + failed) / rows.length * 100) + "%";
+    txt.textContent = (done + failed) + " of " + rows.length + (failed ? " (" + failed + " failed)" : "");
+    btn.textContent = "Adding... " + (done + failed) + "/" + rows.length;
+  }
+  tick();
+  await runPool(rows, 4, async function(r) {
+    try {
+      var product = { Name: r.name, Brand: r.brand, Category: r.category, Spec: r.spec || "", Price: r.price || "", Photo_url: "", in_stock: !!r.inStock };
+      if (DRAFTS) product.is_published = false;
+      var saved = await callFn({ action: "insertProduct", product: product });
+      r.savedId = saved.product.id;
+      if (r.variants && r.variants.length) await callFn({ action: "replaceVariants", product_id: r.savedId, variants: r.variants });
+      r.status = "saved"; r.selected = false; r.error = ""; done++;
+    } catch (e) {
+      r.status = "error"; r.error = e.message; failed++;
+    }
+    tick();
+  });
+  btn.disabled = false;
+  txt.textContent = done + " added" + (DRAFTS ? " as hidden drafts" : " to the website") + (failed ? ", " + failed + " failed (tick them again to retry)" : "") + ".";
+  if (failed) document.getElementById("bulk-show").value = "failed";
+  renderBulkGrid();
+  loadProducts();
+});
 
 function showMsg(id, type, text) {
   var el = document.getElementById(id);
@@ -1185,11 +1726,22 @@ function showMsg(id, type, text) {
 
 var photoArea = document.getElementById("photo-upload-area");
 var addVarBtn = document.getElementById("add-variant-btn");
-var saveProdBtn = document.getElementById("save-product-btn");
-if(photoArea) photoArea.addEventListener("click", function(){ document.getElementById("photo-input").click(); });
+if(photoArea) {
+  photoArea.addEventListener("click", function(){ document.getElementById("photo-input").click(); });
+  // Drag photos straight from the desktop onto the photo box.
+  ["dragenter", "dragover"].forEach(function(ev) {
+    photoArea.addEventListener(ev, function(e) { e.preventDefault(); photoArea.classList.add("drag"); });
+  });
+  ["dragleave", "drop"].forEach(function(ev) {
+    photoArea.addEventListener(ev, function(e) { e.preventDefault(); photoArea.classList.remove("drag"); });
+  });
+  photoArea.addEventListener("drop", function(e) { if (e.dataTransfer && e.dataTransfer.files.length) addPhotoFiles(e.dataTransfer.files); });
+}
 if(addVarBtn) addVarBtn.addEventListener("click", function(){ addVariantRow(); });
-if(saveProdBtn) saveProdBtn.addEventListener("click", saveProduct);
+document.getElementById("save-product-btn").addEventListener("click", function(){ saveProduct(false); });
+document.getElementById("save-next-btn").addEventListener("click", function(){ saveProduct(true); });
 
+setDraftMode(false);
 setTimeout(checkServer, 1500);
 </script>
 </body>
